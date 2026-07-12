@@ -1,16 +1,143 @@
-# React + Vite
+# 🎬 YouTube Clone With API
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive YouTube Clone built with **React**, **Vite**, and the **YouTube Data API**. The application allows users to browse videos, search content, watch videos, and explore channel information through a clean and responsive interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
 
-## React Compiler
+https://apiyoutubeclone.netlify.app/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- YouTube Video Feed
+- Search Videos
+- Watch Videos
+- Channel Information
+- Responsive Design
+- Fast Navigation
+- API Integration
+- Modern UI
+- Reusable React Components
+- Mobile Friendly
+
+---
+
+## 🛠️ Tech Stack
+
+- React 19
+- Vite
+- Tailwind CSS
+- React Router DOM
+- Axios
+- YouTube Data API v3
+- JavaScript (ES6+)
+
+---
+
+## 📂 Folder Structure
+
+```text
+src
+│
+├── assets
+├── components
+├── pages
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/salmancode-dev/Youtube-Clone-With-API.git
+```
+
+Go to the project folder
+
+```bash
+cd Youtube-Clone-With-API
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run development server
+
+```bash
+npm run dev
+```
+
+Create production build
+
+```bash
+npm run build
+```
+
+Preview production build
+
+```bash
+npm run preview
+```
+
+---
+
+## 🔑 Environment Variables
+
+Create a `.env` file in the project root.
+
+```env
+VITE_YOUTUBE_API_KEY=your_api_key
+```
+
+Replace `your_api_key` with your own YouTube Data API key.
+
+---
+
+## 📱 Responsive Design
+
+- Mobile
+- Tablet
+- Laptop
+- Desktop
+
+---
+
+## 🎯 Future Improvements
+
+- User Authentication
+- Video Comments
+- Like & Dislike System
+- Watch Later
+- Playlist Management
+- Dark Mode
+- Infinite Scrolling
+- Trending Videos
+
+---
+
+## 👨‍💻 Author
+
+**Salman Mughal**
+
+GitHub:
+https://github.com/salmancode-dev
+
+LinkedIn:
+https://www.linkedin.com/in/salman-imran-1818sz
+
+---
+
+## ⭐ Support
+
+If you found this project useful, please give it a ⭐ on GitHub.
